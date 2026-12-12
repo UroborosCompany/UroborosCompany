@@ -1,3 +1,9 @@
+<div data-importer="border">
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=3c9071"  />
+</div>
+
+###
+
 <h1 data-importer="text" align="center">Вⲥⲉⲭ ⲡⲣυⲃⲉⲧⲥⲧⲃⲩю!</h1>
 
 ###
@@ -28,12 +34,6 @@
 
 ###
 
-<div data-importer="border">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=3c9071"  />
-</div>
-
-###
-
 <h1 data-importer="text" align="center">Сⲟⲟⲧⲃⲉⲧⲥⲧⲃυⲉ Acceptable Use Policies GitHub</h1>
 
 ###
@@ -42,14 +42,16 @@
 
 ###
 
-<img data-importer="snake" src="https://raw.githubusercontent.com/maurodesouz/maurodesouz/snake-output/snake.svg" alt="Snake animation" />
-
-###
-
 <h1 data-importer="text" align="center">Пⲣⲁⲃυⲗⲁ υⲥⲡⲟⲗьⳅⲟⲃⲁⲏυя ⲇⲗя ⲡⲟⲗьⳅⲟⲃⲁⲧⲉⲗⲉύ</h1>
 
 ###
 
 <h4 data-importer="text" align="left">Используя наши проекты, вы соглашаетесь:<br><br>* не применять их для нарушения законодательства вашей юрисдикции;<br><br>* не использовать их для обхода платного доступа, DRM, лицензионных ограничений или ограничений, установленных правообладателями и операторами сервисов;<br><br>* не распространять через них контент, права на который вам не принадлежат;<br><br>* самостоятельно проверять законность использования инструмента в вашей ситуации.<br><br>Мы не предоставляем юридических консультаций и не гарантируем, что использование инструмента будет соответствовать требованиям вашего провайдера, работодателя или конкретной платформы.</h4>
+
+###
+
+<div data-importer="border">
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=3c9071"  />
+</div>
 
 ###
